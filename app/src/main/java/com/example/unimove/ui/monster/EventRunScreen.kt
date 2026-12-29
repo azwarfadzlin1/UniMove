@@ -136,61 +136,39 @@ private const val ROUTE_LAYER_ID = "monster-event-route-layer"
 
 private val UKM_MONSTER_SPAWNS = listOf(
     EventMonsterSpawn(
-        id = "ukm-pendeta-zaaba-bee",
-        name = "Bee Monster",
-        position = LatLng(2.919770, 101.773583),
-        modelAsset = "models/animal-bee.glb",
-        markerColor = Color(0xFFE11D48)
+        id = "ioi-mydigitalid-dog",
+        name = "Dog Monster",
+        position = LatLng(2.96917, 101.71146),
+        modelAsset = "models/animal-dog.glb",
+        markerColor = Color(0xFF9333EA),
+        visibleRadiusMeters = 300f,
+        encounterRadiusMeters = 200f
     ),
     EventMonsterSpawn(
-        id = "ukm-sel-fuel-bunny",
+        id = "ioi-tower1-bunny",
         name = "Bunny Monster",
-        position = LatLng(2.922100, 101.773704),
+        position = LatLng(2.97003, 101.71127),
         modelAsset = "models/animal-bunny.glb",
-        markerColor = Color(0xFFF97316)
+        markerColor = Color(0xFFF97316),
+        encounterRadiusMeters = 60f
     ),
     EventMonsterSpawn(
-        id = "ukm-kbh-cat",
+        id = "ioi-citymall-cat",
         name = "Cat Monster",
-        position = LatLng(2.927198, 101.777917),
+        position = LatLng(2.96946, 101.71421),
         modelAsset = "models/animal-cat.glb",
-        markerColor = Color(0xFFEAB308)
+        markerColor = Color(0xFFEAB308),
+        encounterRadiusMeters = 60f
     ),
     EventMonsterSpawn(
-        id = "ukm-canselori-caterpillar",
-        name = "Caterpillar Monster",
-        position = LatLng(2.928833, 101.779097),
-        modelAsset = "models/animal-caterpillar.glb",
-        markerColor = Color(0xFF22C55E)
+        id = "shah-alam-seksyen7-bee",
+        name = "Bee Monster",
+        position = LatLng(3.07134, 101.48159),
+        modelAsset = "models/animal-bee.glb",
+        markerColor = Color(0xFFF59E0B),
+        visibleRadiusMeters = 500f,
+        encounterRadiusMeters = 300f
     ),
-    EventMonsterSpawn(
-        id = "ukm-dectar-chick",
-        name = "Chick Monster",
-        position = LatLng(2.930138, 101.778277),
-        modelAsset = "models/animal-chick.glb",
-        markerColor = Color(0xFF14B8A6)
-    ),
-    EventMonsterSpawn(
-        id = "ukm-kkm-cow",
-        name = "Cow Monster",
-        position = LatLng(2.927137, 101.788936),
-        modelAsset = "models/animal-cow.glb",
-        markerColor = Color(0xFF0EA5E9)
-    ),
-    EventMonsterSpawn(
-        id = "ukm-arena-crab",
-        name = "Crab Monster",
-        position = LatLng(2.936300, 101.783794),
-        modelAsset = "models/animal-crab.glb",
-        markerColor = Color(0xFF6366F1)
-    ),
-    EventMonsterSpawn(
-        id = "ukm-pusanika-deer",
-        name = "Deer Monster",
-        position = LatLng(2.925991, 101.780755),
-        modelAsset = "models/animal-deer.glb",
-        markerColor = Color(0xFFA855F7)
-    )
 )
 
 @Composable
